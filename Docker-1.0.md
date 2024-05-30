@@ -1,20 +1,14 @@
-# Wat is Docker
+# Docker Installeren
 
-Docker is een opensource platform dat als doel heeft om te vermijden dat applicaties op 1 computer wel werkt maar niet op een andere.
-Docker Gebruikt hiervoor containers (containers zijn een geïsoleerd ruimte waarin de applicatie met al zijn dependenties zit).
+Het eerste wat je moet doen, is Docker Desktop installeren.
 
-Voordelen van containers: 
-1. Isolatie/ Verplaatsbaar:   Het Feit dat de container geïsoleerd zijn zorgt er voor dat de applicatie op ongeveer elke computer zal werken die Docker heeft geïnstalleerd. 
+Gebruik Hiervoor de Volgende [link](https://www.docker.com/products/docker-desktop/), Let op dat je de versie voor jouw besturingssysteem kiest.
 
-2. Efficiënt/ Licht gewicht: Aangezien in de Docker container alleen de nodige dependenties van de applicaties zal zorgt dit voor een Hooge efficiëntie en een snelle opstart proces.
+Volg daarna de instructies van de Docker Desktop Installer.
 
-3. Schaalbaar: Door de grootte efficiëntie is het mogelijke om snel meerdere containers op te starten als hier meer vraag naar komt.
+Als Docker Desktop eenmaal geopend is, zou het er als volgt uit moeten zien:
 
-## Docker Container Opbouwen
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/2ec465a6-f912-43fd-ab9b-bc5f999588ce)
 
-Je computer zal niet zo maar aan een container kommen deze moeten eerst op jou systeem moeten worden opgebouwd:
-
-* Images: Een Docker image is de basis van je container het is een "Read only" file waarin al de informatie van van je applicatie,  Images bevatten de applicatiecode, runtime, bibliotheken, afhankelijkheden, ... 
-* Containers: De containers zal de image "aflezen" en er een geïsoleerde gebruik bare applicatie van maken  
-* Dockerfile: De Dockerfile is een tekst bestand op je waarin al informatie staat van hoe de image moet opgebouwd worden.
+Het enige dat zal verschillen, is dat jij nog geen containers hebt. Dit komt later.
 
