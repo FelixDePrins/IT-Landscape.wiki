@@ -2,7 +2,7 @@
 
 Docker is een open-source platform dat is ontworpen om te voorkomen dat applicaties wel op de ene computer werken, maar niet op een andere. Docker maakt hiervoor gebruik van containers. Containers zijn geïsoleerde omgevingen waarin de applicatie met al zijn afhankelijkheden draait.
 
-## Voordelen van containers
+##  Voordelen van containers
 
 1. **Isolatie en Verplaatsbaarheid:** Omdat containers geïsoleerd zijn, zorgt dit ervoor dat de applicatie op vrijwel elke computer werkt die Docker heeft geïnstalleerd.
 
