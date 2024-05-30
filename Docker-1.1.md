@@ -3,6 +3,9 @@
 Het eerste wat je moet doen, is Docker Desktop installeren.
 
 Gebruik Hiervoor de Volgende [link](https://www.docker.com/products/docker-desktop/), Let op dat je de versie voor jouw besturingssysteem kiest.
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/a8faf17c-5d49-4375-bfc7-5595f3074ddd)
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/38b8c5b7-082c-4f84-ad04-424e89ea8ab4)
+
 
 Volg daarna de instructies van de Docker Desktop Installer.
 
