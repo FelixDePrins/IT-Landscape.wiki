@@ -2,41 +2,46 @@
 
 ## Docker image opstarten
 
-Hoe je een docker "app" opstart zal ik uitleggen aan de hand van een voorbeeld ga naar de volgende github link: https://github.com/UCLL-IT-Landscape/docker-example. Download de zipfile en pak deze folder uit:  
+Hier leg ik uit hoe je een Docker-app opstart aan de hand van een voorbeeld. Ga naar de volgende GitHub-link: [UCLL-IT-Landscape/docker-example](https://github.com/UCLL-IT-Landscape/docker-example). Download de zipfile en pak deze uit:
+  
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/f051f948-0509-4c9d-a433-6fe4ed7d31a9)
-Open nu deze folder met je favoriete code editer ik zal het uitleggen via Visual studio code. Je document zou er als het volgt moeten uitzien eenmaal geopend in visual studio code. 
+Open nu deze folder met je favoriete code-editor. Ik zal het uitleggen via Visual Studio Code. Je document zou er als volgt uit moeten zien eenmaal geopend in Visual Studio Code:
 
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/c8787d06-1eb2-4eb4-bca6-9d731ed698e6)
 
-Zoals je al kunt zien is in dit geval al een Dockerfile aangemaakt hier moet je voor dit voorbeeld dus al niet meer op letten (meer uitleg hier later over).
-Om het project op te starten zullen we de volgende commando's moeten uitvoeren in de command prompt:
-`docker build` en `docker run`.
-Maar voor we deze commando's kunnen uitvoeren moet je eerst je naar de juiste directy gaan in je command prompt doe dit door in je bestanden naar de juiste folder te gaan en dan te rechter muisklikken in die folder klik dan op "openen in Terminal" (je kan ook het "cd" commando gebruiken als je weet hoe dit moet).
+Zoals je kunt zien, is in dit geval al een Dockerfile aangemaakt. Hier hoef je voor dit voorbeeld dus niet meer op te letten (meer uitleg hierover later).
+
+Om het project op te starten, moeten we de volgende commando's uitvoeren in de command prompt: docker build en docker run. Maar voordat we deze commando's kunnen uitvoeren, moet je eerst naar de juiste directory gaan in je command prompt. Doe dit door in je bestanden naar de juiste folder te gaan en dan met de rechtermuisknop in die folder te klikken en "Openen in Terminal" te selecteren (je kunt ook het "cd"-commando gebruiken als je weet hoe dit moet).
 
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/bbf4c998-5c49-4205-adbc-f1883fd67d7f)
 
-Wanneer dat je juist zit voor dan het volgende docker build commando uit (dit kan even duren):
+Wanneer je in de juiste directory bent, voer dan het volgende docker build-commando uit (dit kan even duren):
 
 `docker build -t docker_example .`
 
-Dit comand zal je image nu bouwen het `-t` commando tags de image met de volgende naam in dit geval: `docker_example` is de naam die je de image geeft en de punt `.` op het einde zegt dat het de image moet bouwen met de dockerfile in de file waarin je zich nu bevind.
+Dit commando bouwt je image. Het -t-commando tagt de image met de naam docker_example, en de punt . aan het einde geeft aan dat het de image moet bouwen met de Dockerfile in de huidige directory.
 
-
-Nu dat je de Image hebt gebouwd wil je hem natuurlijk ook opstarten dit zullen we doen met het volgende comando:
+Nu je de image hebt gebouwd, wil je deze ook opstarten. Dit doen we met het volgende commando:
 
 `docker run -d -p 3000:3000 docker_example`
 
-Het `docker run` commando start de aplicatie, `-d` start de app in detached mode (in de achtergrond). `-p 3000:3000` zecht ons op welke localhost server de computer de app zal runnen dit moet in ons gavel op 3000:3000 zijn aangezien dit zo staat in de dockerfile. `docker_example` is hoe we de app hebben genoemt.
+Het docker run-commando start de applicatie. -d start de app in detached mode (op de achtergrond). -p 3000:3000 geeft aan op welke localhost-poort de computer de app zal draaien. In ons geval moet dit 3000:3000 zijn, zoals aangegeven in de Dockerfile. docker_example is de naam die we aan de app hebben gegeven.
 
-Normaal gezien kan je nu naar [localhost:3000](http://localhost:3000/) te surfen in je browser of je kan ook via docker desktop gaan (als de app goed is opgestart zou je hem nu op het dashboard moeten zien).
+Nu zou je naar [localhost:3000](http://localhost:3000/) moeten kunnen surfen in je browser. Je kunt ook via Docker Desktop gaan; als de app goed is opgestart, zou je deze nu op het dashboard moeten zien.
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/1607b2cd-c890-46e4-91b2-652acf07eaf5)
 
 Om de container stop te zetten gebruik dan het volgende commando:
 
-``
+`docker stop <container-id>`
 
-``
+Om de container-id te vinden gebruik je dit commando:
 
-``
+`docker ps`
+
+Om de container te verwijderen, gebruik je het volgende commando:
+
+`docker rm <container-id>` , Gebruik `docker rm -f <container-id>` om de container te stoppen en te verwijderen tegelijk.
+
+Als je de app aanpast, moet je het docker build- en docker run-commando opnieuw uitvoeren en de oude container verwijderen, aangezien je niet twee applicaties op dezelfde localhost kunt draaien.
 
 
