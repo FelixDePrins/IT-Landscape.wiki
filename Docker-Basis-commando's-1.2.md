@@ -42,6 +42,30 @@ Om de container te verwijderen, gebruik je het volgende commando:
 
 `docker rm <container-id>` , Gebruik `docker rm -f <container-id>` om de container te stoppen en te verwijderen tegelijk.
 
-Als je de app aanpast, moet je het docker build- en docker run-commando opnieuw uitvoeren en de oude container verwijderen, aangezien je niet twee applicaties op dezelfde localhost kunt draaien.
+Als je de app aanpast, moet je het docker build en docker run commando opnieuw uitvoeren en de oude container verwijderen, aangezien je niet twee applicaties op dezelfde localhost kunt draaien. dit is natuurlijk een heel gedoe daarom zal ik nu uitleggen hoe dit anders kan.
 
+## Deelen van image
 
+Ga naar [Docker Hub](https://hub.docker.com/) en maak een account aan. 1 maal je dit hebt gedaan klik dan op de creat repository knop:
+
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/3dbd2377-cdb0-4d25-874c-3b40e7a8e2c0)
+
+noem je repository bv docker_example en zorg dat Visibility op public staat en klik op create.
+
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/f95839db-548c-4b81-b558-0e905fe8d318)
+
+Voor je het kunt `push` commando kunt uitvoeren moet je eerst je repetitor tagen met het volgende commando uitvoeren:
+
+`docker tag docker_example <jouw-dockerhub-username>/docker_example`
+
+Nu kan je het push commando uitvoeren:
+
+`docker push <jouw-dockerhub-username>/docker_example`
+
+Om je aplicatie nu te bekijken zullen we [docker playground](https://labs.play-with-docker.com/). Gebruiken klik op +ADD NEW INSTANCE en voer het volgende start commando in de command prompt van docker playground:
+
+`docker run -dp 3000:3000 <jouw- dockerhub-username>/docker_example`
+
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/9afe21ca-11f9-459a-a3d9-5303de01f42c)
+
+Als alles goed gaat dan komt er een knop "3000" te staan klik hier op om je app te zien.
