@@ -42,7 +42,7 @@ Om de container te verwijderen, gebruik je het volgende commando:
 
 `docker rm <container-id>` , Gebruik `docker rm -f <container-id>` om de container te stoppen en te verwijderen tegelijk.
 
-Als je de app aanpast, moet je het docker build en docker run commando opnieuw uitvoeren en de oude container verwijderen, aangezien je niet twee applicaties op dezelfde localhost kunt draaien. dit is natuurlijk een heel gedoe daarom zal ik nu uitleggen hoe dit anders kan.
+Als je de app aanpast, moet je het docker build en docker run commando opnieuw uitvoeren en de oude container verwijderen, aangezien je niet twee applicaties op dezelfde localhost kunt draaien.
 
 ## Deelen van image
 
