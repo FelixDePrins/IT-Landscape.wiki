@@ -8,3 +8,22 @@ Docker Compose is een hulpmiddel dat helpt bij het beheren van applicaties die m
 
 Het Zal niet meer nodig te zijn om Docker Compose nog te downloaden aangezien je docker desktop al hebt heb je docker compose. Als je docker desktop nog niet hebt [download](https://github.com/FelixDePrins/IT-Landscape/wiki/Docker--Installeren-1.1) het dan.
 
+Opnieuw zal ik dit uitleggen aan de hand van een voorbeeld: [download](https://github.com/UCLL-IT-Landscape/docker-compose-example) de zipfile en pak de zipfile uit. open deze folder in Visual Studio code. Normaal gezien zou je nu een deze fills moeten zien:
+
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/ef927c15-4ec9-4c57-926b-9dd9c1071d62)
+
+Op de Afbeelding kan je zien dat ik de Docker Compose file heb aangeduid en nog 2 andere files namelijk "start.sh" en "stop.sh" in de start.sh file staat welk commando je moet in voeren in je comand prompt (zorg dat je in de juiste directory zit) :
+
+`docker compose up --build`
+
+In stop.sh file staat hoe je de docker compose stopt:
+
+`docker compose down`
+
+Als je het eerste comando goed uitvoerd dan zal je het volgende zien op docker desktop:
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/a3ae9de4-b411-4b26-a92b-d5891724c6c9)
+
+
+
+
+
