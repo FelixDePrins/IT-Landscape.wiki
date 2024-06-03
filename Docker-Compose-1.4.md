@@ -6,4 +6,4 @@ Docker Compose is een hulpmiddel dat helpt bij het beheren van applicaties die m
 
 ### Docker Compose beginen
 
-Het Zal niet meer nodig te zijn om Docker Compose nog te downloaden aangezien je docker desktop al hebt heb je docker compose. Als je docker desktop nog niet hebt download het dan.
+Het Zal niet meer nodig te zijn om Docker Compose nog te downloaden aangezien je docker desktop al hebt heb je docker compose. Als je docker desktop nog niet hebt [download](https://github.com/FelixDePrins/IT-Landscape/wiki/Docker--Installeren-1.1) het dan.
