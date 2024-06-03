@@ -9,26 +9,26 @@ Opnieuw zal ik dit uitleggen aan de hand van een voorbeeld: [download](https://g
 
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/ef927c15-4ec9-4c57-926b-9dd9c1071d62)
 
-Op de Afbeelding kan je zien dat ik de Docker Compose file heb aangeduid en nog 2 andere files namelijk "start.sh" en "stop.sh" in de start.sh file staat welk commando je moet in voeren in je comand prompt (zorg dat je in de juiste directory zit) :
+Op de afbeelding kun je zien dat ik de Docker Compose file heb aangeduid en nog twee andere files, namelijk "start.sh" en "stop.sh". In de start.sh file staat welk commando je moet invoeren in je command prompt (zorg dat je in de juiste directory zit):
 
 `docker compose up --build`
 
-In stop.sh file staat hoe je de docker compose stopt:
+In de stop.sh file staat hoe je de Docker Compose stopt:
 
 `docker compose down`
 
-Als je het eerste comando goed uitvoerd dan zal je het volgende zien op docker desktop:
+Als je het eerste commando goed uitvoert, zal je het volgende zien op Docker Desktop:
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/a3ae9de4-b411-4b26-a92b-d5891724c6c9)
 
-Wanneer je hier op verder klikt zal je al de containers van deze compose zien.
+Wanneer je hierop verder klikt, zal je alle containers van deze Compose zien.
 
-### docker compose file
+### Docker Compose file
 
-Dit is onze docker compose file:
+Dit is onze Docker Compose file:
 
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/297fcbd5-9b86-4ff2-bd67-068bc180c7e9)
 
-Als je wilt weten hou je zon docker compose file moet opbouwen kijk dan deze [video](https://www.youtube.com/watch?v=SXwC9fSwct8&t=16m:13s)
+Als je wilt weten hoe je zo'n Docker Compose file moet opbouwen, kijk dan deze [video](https://www.youtube.com/watch?v=SXwC9fSwct8&t=16m13s).
 
 
 
