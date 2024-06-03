@@ -1,15 +1,24 @@
-# Docker file
+# Dockerfile
+In ons voorbeeld heb je waarschijnlijk al gemerkt dat er een Dockerfile aanwezig is. Als je deze opent, ziet deze er normaal gesproken zo uit:
 
-In onze voorbeeld zul je waarschijnlijk al gemerkt hebben dat er een dockerfile zit die als je hem opend er normaal zo zal uitzien:
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/43cb2afa-35c0-4e75-91f2-d0fd1f17c8a9)
 
-Als je een dockerfile moet aan maken voor bevoordeeld een ander project dan moet je gewoon een file aanmaken en die `Dockerfile` noemen in de zelfde map als de package.json file. Een dockerfile is zoals je kunt zien een file waarin alle instructies staan van hoe docker de docker image moet maaken.
-Wil je een gedetailleerd uitleg van hoe je zon Dockerfile moet opstellen dan raat ik je aan om deze [video](https://www.youtube.com/watch?v=1ymi24PeF3M) te bekijken hierin word uitgelegd aan de hand van een demo hoe je dit exact moet aanmaken.
+Als je een Dockerfile moet aanmaken voor bijvoorbeeld een ander project, maak je eenvoudigweg een bestand aan en noem dit Dockerfile in dezelfde map als de package.json file. Een Dockerfile bevat instructies over hoe Docker de Docker image moet maken.
 
-Ik zal een korte uitleg geven. In het algemeen bestaat een dockerfile uit instrukties en argumenten elke instructie is een nieuwe laag en deze moeten in de juiste volgorden worden uitgevoerd:
+Wil je een gedetailleerde uitleg over hoe je een Dockerfile moet opstellen? Dan raad ik je aan om deze [video](https://www.youtube.com/watch?v=1ymi24PeF3M) te bekijken. Hierin wordt aan de hand van een demo uitgelegd hoe je dit precies moet doen.
 
-`FROM` is op de eerstelijn de instruktie en `node:14` is het argument, de instruktie die word gegeven is: maak een een basis image van node.js (versie 14).
+Ik zal een korte uitleg geven. Over het algemeen bestaat een Dockerfile uit instructies en argumenten. Elke instructie vormt een nieuwe laag, en deze moeten in de juiste volgorde worden uitgevoerd:
 
-`WORKDIR` kan je eigenlijke zien als een cd commando in de dockerfile alle opvolgende commando's in de dockerfile zullen zich in de aangewezen directory plaatsvinden in dit geval: `/usr/src/app`.
+* `FROM `is de eerste instructie. node:14 is het argument. Deze instructie maakt een basis image van Node.js (versie 14).
 
-`COPY` kopieert naar de werkmap of naar de plaats waar `WORKDIR` naar wijst zo word alles in je image gezet de redden dat we eerst `package*.json ./` kopiëren (alle dependenties van je app) is omdat dit het proces versneld 
+* `WORKDIR `werkt als het `cd`-commando in een Dockerfile. Alle volgende commando's in de Dockerfile zullen in de aangegeven directory plaatsvinden, in dit geval: `/usr/src/app`.
+
+* `COPY `kopieert bestanden naar de werkmap of naar de locatie waar `WORKDIR` naar verwijst. Zo wordt alles in je image geplaatst.
+
+* `RUN npm install` zal alle afhankelijkheden downloaden. De reden dat we dit doen voordat we de rest van de applicatiecode kopiëren (`COPY . .`) samen met de package*.json-bestanden, is omdat dit het proces versnelt.
+
+* `EXPOSE 3000` opent poort 3000 waarop de applicatie zal draaien, in ons geval localhost:3000.
+
+* Ten slotte, `CMD ["node", "src/server.js"]`. `CMD `geeft aan wanneer de applicatie moet starten, in dit geval wanneer de container wordt opgestart.
+
+Naast deze instructies zijn er nog veel meer. Als je deze wilt ontdekken, gebruik dan deze [link](https://docs.docker.com/reference/dockerfile/).
