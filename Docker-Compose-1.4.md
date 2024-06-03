@@ -23,6 +23,15 @@ In stop.sh file staat hoe je de docker compose stopt:
 Als je het eerste comando goed uitvoerd dan zal je het volgende zien op docker desktop:
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/a3ae9de4-b411-4b26-a92b-d5891724c6c9)
 
+Wanneer je hier op verder klikt zal je al de containers van deze compose zien.
+
+### docker compose file
+
+Dit is onze docker compose file:
+
+![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/297fcbd5-9b86-4ff2-bd67-068bc180c7e9)
+
+Als je wilt weten hou je zon docker compose file moet opbouwen kijk dan deze [video](https://www.youtube.com/watch?v=SXwC9fSwct8&t=16:13)
 
 
 
