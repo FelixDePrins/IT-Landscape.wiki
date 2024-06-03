@@ -31,7 +31,7 @@ Dit is onze docker compose file:
 
 ![image](https://github.com/FelixDePrins/IT-Landscape/assets/160498736/297fcbd5-9b86-4ff2-bd67-068bc180c7e9)
 
-Als je wilt weten hou je zon docker compose file moet opbouwen kijk dan deze [video](https://www.youtube.com/watch?v=SXwC9fSwct8&t=16:30)
+Als je wilt weten hou je zon docker compose file moet opbouwen kijk dan deze [video](https://www.youtube.com/watch?v=SXwC9fSwct8&t=16m:30s)
 
 
 
