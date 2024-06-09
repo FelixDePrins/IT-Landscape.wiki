@@ -1,1 +1,1 @@
-Welcome to the IT-Landscape wiki!
+Welkome in mijn IT-Landscape wiki!
